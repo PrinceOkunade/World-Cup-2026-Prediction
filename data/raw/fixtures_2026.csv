@@ -1,0 +1,73 @@
+group,team_a,team_b,host_country,stage
+A,Mexico,South Africa,Mexico,group
+A,Mexico,South Korea,Mexico,group
+A,Mexico,Czech Republic,Mexico,group
+A,South Africa,South Korea,Mexico,group
+A,South Africa,Czech Republic,Mexico,group
+A,South Korea,Czech Republic,Mexico,group
+B,Canada,Bosnia and Herzegovina,Canada,group
+B,Canada,Qatar,Canada,group
+B,Canada,Switzerland,Canada,group
+B,Bosnia and Herzegovina,Qatar,Canada,group
+B,Bosnia and Herzegovina,Switzerland,Canada,group
+B,Qatar,Switzerland,Canada,group
+C,Brazil,Morocco,United States,group
+C,Brazil,Haiti,United States,group
+C,Brazil,Scotland,United States,group
+C,Morocco,Haiti,United States,group
+C,Morocco,Scotland,United States,group
+C,Haiti,Scotland,United States,group
+D,United States,Paraguay,United States,group
+D,United States,Australia,United States,group
+D,United States,Turkey,United States,group
+D,Paraguay,Australia,United States,group
+D,Paraguay,Turkey,United States,group
+D,Australia,Turkey,United States,group
+E,Germany,Curacao,United States,group
+E,Germany,Ivory Coast,United States,group
+E,Germany,Ecuador,United States,group
+E,Curacao,Ivory Coast,United States,group
+E,Curacao,Ecuador,United States,group
+E,Ivory Coast,Ecuador,United States,group
+F,Netherlands,Japan,United States,group
+F,Netherlands,Sweden,United States,group
+F,Netherlands,Tunisia,United States,group
+F,Japan,Sweden,United States,group
+F,Japan,Tunisia,United States,group
+F,Sweden,Tunisia,United States,group
+G,Belgium,Egypt,Canada,group
+G,Belgium,Iran,Canada,group
+G,Belgium,New Zealand,Canada,group
+G,Egypt,Iran,Canada,group
+G,Egypt,New Zealand,Canada,group
+G,Iran,New Zealand,Canada,group
+H,Spain,Cape Verde,United States,group
+H,Spain,Saudi Arabia,United States,group
+H,Spain,Uruguay,United States,group
+H,Cape Verde,Saudi Arabia,United States,group
+H,Cape Verde,Uruguay,United States,group
+H,Saudi Arabia,Uruguay,United States,group
+I,France,Senegal,United States,group
+I,France,Iraq,United States,group
+I,France,Norway,United States,group
+I,Senegal,Iraq,United States,group
+I,Senegal,Norway,United States,group
+I,Iraq,Norway,United States,group
+J,Argentina,Algeria,United States,group
+J,Argentina,Austria,United States,group
+J,Argentina,Jordan,United States,group
+J,Algeria,Austria,United States,group
+J,Algeria,Jordan,United States,group
+J,Austria,Jordan,United States,group
+K,Portugal,DR Congo,United States,group
+K,Portugal,Uzbekistan,United States,group
+K,Portugal,Colombia,United States,group
+K,DR Congo,Uzbekistan,United States,group
+K,DR Congo,Colombia,United States,group
+K,Uzbekistan,Colombia,United States,group
+L,England,Croatia,United States,group
+L,England,Ghana,United States,group
+L,England,Panama,United States,group
+L,Croatia,Ghana,United States,group
+L,Croatia,Panama,United States,group
+L,Ghana,Panama,United States,group

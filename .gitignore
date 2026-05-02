@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+*.egg-info/
+build/
+dist/
+
+# Data artefacts
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.json
+data/processed/*.parquet
+data/processed/*.csv
+models/*.pkl
+models/*.joblib
+reports/*.csv
+
+# Keep committed fallback data and final results
+!data/raw/squads_2026.csv
+!data/raw/fixtures_2026.csv
+!data/raw/player_awards_2026.csv
+!reports/probabilities.csv
